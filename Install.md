@@ -67,6 +67,12 @@ Run the following task to setup your index and import the data into ES (make sur
 bundle exec rake es:load
 ```
 
+If you are using an empty database you will need at least the curriculum tree root nodes (`subjects`). Load them via:
+
+```bash
+bundle exec rake db:seed:lcms
+```
+
 ## Additional components
 
 ### Fonts
